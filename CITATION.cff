@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this scientific code or data, cite this version of the research package."
+title: "Identifiability Limits of Nonlinear Black Hole Absorption — Code and Data"
+type: software
+authors:
+  - given-names: Jiahe
+    family-names: Ying
+    affiliation: "School of Physics, Peking University, Beijing 100871, China"
+    email: "230012440@stu.pku.edu.cn"
+version: 1.0.0
