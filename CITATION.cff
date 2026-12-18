@@ -6,5 +6,7 @@ authors:
   - given-names: Jiahe
     family-names: Ying
     affiliation: "School of Physics, Peking University, Beijing 100871, China"
-    email: "230012440@stu.pku.edu.cn"
-version: 1.0.0
+version: 1.1.0
+repository-code: "https://github.com/starpacker/BH-TI-Code-and-Data"
+url: "https://github.com/starpacker/BH-TI-Code-and-Data/releases/tag/v1.1.0"
+date-released: 2026-12-18
